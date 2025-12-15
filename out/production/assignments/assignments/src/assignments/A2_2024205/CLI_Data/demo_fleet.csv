@@ -1,0 +1,6 @@
+#Type,ID,Model,MaxSpeed,CurrentMileage,Specific1(Wheels/Alt/Sail),Specific2(Fuel/CargoCap),...
+Car,C001,Toyota Camry,180.0,6000.0,4,3.3333333333333286,5,5,false
+Truck,T001,Ford F-150,160.0,21000.0,6,25.0,5000.0,0.0,true
+Bus,B001,Mercedes Sprinter,140.0,16000.0,6,0.0,50,50,500.0,0.0,true
+Airplane,A001,Boeing 747,900.0,51000.0,12000.0,19800.0,200,200,10000.0,0.0,true
+CargoShip,S001,Evergreen,45.0,121000.0,false,4750.0,50000.0,0.0,true

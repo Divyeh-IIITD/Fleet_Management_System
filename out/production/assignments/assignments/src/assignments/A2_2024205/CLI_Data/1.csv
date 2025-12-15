@@ -1,0 +1,16 @@
+Type,ID,Model,MaxSpeed,CurrentMileage,Specific1 (Wheels/Alt/Sail),Specific2 (Fuel/CargoCap),Specific3 (PassCap/CurrCargo),Specific4 (CurrPass/Maint),Specific5 (CargoCap/...),Specific6 (CurrCargo/...),Specific7 (Maint/...)
+Car,C101,Honda Civic,190,12500.5,4,35.5,5,2,,,TRUE
+Car,C102,Tesla Model 3,225,8300,4,0,5,1,,,FALSE
+Car,C103,Honda Civic,188,300,4,48,5,5,,,FALSE
+Truck,T201,Ford F-150,170,35600,6,120,5000,1500,,,TRUE
+Truck,T202,RAM 1500,175,9800,6,95,4500,3000,,,FALSE
+Bus,B301,Volvo 9700,120,68000,8,250,60,45,500,100,TRUE
+Bus,B302,Mercedes Tourismo,125,5200,8,280,55,10,500,50,FALSE
+Airplane,A401,Boeing 737,850,150000,11000,15000,180,150,8000,2000,TRUE
+Airplane,A402,Airbus A320,870,7500,12000,18000,200,190,7000,5000,FALSE
+Airplane,A403,Cessna 172,226,1100,4000,150,4,1,0,0,FALSE
+CargoShip,S501,Emma Maersk,47,250000,FALSE,80000,150000,100000,,,TRUE
+CargoShip,S502,Cutty Sark,30,500000,TRUE,1000,500,TRUE,,,
+CargoShip,S503,Generic Freighter,40,9500,FALSE,15000,60000,20000,,,FALSE
+Car,C104,BMW M3,250,2200,4,55,5,3,,,FALSE
+Truck,T203,Tesla Cybertruck,190,500,4,0,3500,0,,,FALSE
